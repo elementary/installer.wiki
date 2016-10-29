@@ -8,10 +8,12 @@ Before installation, we check to see if installation is possible and all the cor
 
 Here are the checks in order:
 
+# Fatal Checks
+
 ## Not Enough Space
 There is not enough room on your device to install elementary. We recommend a minimum of 5GB of storage
 
-This check is fatal
+# Non-Fatal Checks
 
 ## Your Device May Be Too Slow
 Your device doesn't meet the recommended hardware requirements. This may cause it to run slowly or freeze.
