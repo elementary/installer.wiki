@@ -10,13 +10,13 @@ Here are the checks in order:
 
 # Fatal Checks
 
-## Not Enough Space
+### Not Enough Space
 There is not enough room on your device to install elementary. We recommend a minimum of 5GB of storage
 
 # Non-Fatal Checks
 
-## Your Device May Be Too Slow
+### Your Device May Be Too Slow
 Your device doesn't meet the recommended hardware requirements. This may cause it to run slowly or freeze.
 
-## Connect to a Power Source
+### Connect to a Power Source
 Your device is running on battery power. It's recommended to be plugged in while installing elementary OS.
