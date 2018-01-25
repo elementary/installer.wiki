@@ -5,11 +5,15 @@ The installation experience should be attractive and effortless to reassure new 
 3. Expert users who have very specific configuration requirements.
 4. OEM-like users who are performing the OS installation, but leaving user-specific details for the final end user.
 
-For the sake of providing a single installer experience, every install is treated as an OEM install; the primary purpose of the installer is to get the bootable OS onto a device. Additional setup (like creating users) will happen after the first boot into the clean system and **not** in the installer.
+## Every Install is an OEM Install
+
+For the sake of providing a single installer experience, every install is treated as an OEM install; the primary purpose of the installer is to get the bootable OS onto a device. Additional setup (like creating users) will happen after the first boot into the clean system and **not** in the installer. This requires an initial setup tool in the installed OS.
+
+## Recovery
 
 The installer may also be used as a recovery medium, whether used from an external drive or from a special partition on the device. If booting to the recovery partition, we may want to slightly tailor the experience and copy.
 
-# Flow
+## Flow
 
 The flow of the installer is relatively linear with a few areas that branch off.
 
@@ -42,6 +46,6 @@ The flow of the installer is relatively linear with a few areas that branch off.
   - [Success](https://github.com/elementary/installer/wiki/Success)
   - Error
 
-## Scary (but hopefully accurate) chart
+### Scary (but hopefully accurate) chart
 
 ![Flow chart](https://i.imgur.com/TrHYAZn.png)
