@@ -9,4 +9,8 @@ To accomplish these, we split encryption into two views:
 
 ![Disk Encryption screenshot](https://i.imgur.com/pFyugH8.png)
 
+Since this is non-destructive at this point (users can go back until they choose their disk and start the installation), we don't need to totally protect them from clicking through to the next screen.
+
 ![Encryption Password screenshot](https://i.imgur.com/ge9VaPn.png)
+
+The password screen acts as a sort of roadblock requiring user interaction, since they need to understand the implications of this password. They can still go back and opt out of encryption.
