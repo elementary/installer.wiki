@@ -17,7 +17,7 @@ The flow of the installer is relatively linear with a few areas that branch off.
 - [Keyboard Layout](https://github.com/elementary/installer/wiki/Keyboard-Layout)
 - Demo Mode or Install?
 - [Issue Detection](https://github.com/elementary/installer/wiki/Issue-Detection)
-- Encryption
+- [Encryption](https://github.com/elementary/installer/wiki/Encryption)
   - Encryption Password
 - [Installation Type](https://github.com/elementary/installer/wiki/Installation-Type) (depends on your hardware and any existing installations)
   - Clean Drive
