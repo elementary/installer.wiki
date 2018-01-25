@@ -37,8 +37,8 @@ The flow of the installer is relatively linear with a few areas that branch off.
     - Choose Disk (Clean Install)
     - Set Partitions (Custom Install)
     - Choose Partition (if replace/upgrade/refresh existing OS)
-    - Install (if only one disk)
-- Installation Progress
+    - Installation Progress (if only one disk)
+- [Installation Progress](https://github.com/elementary/installer/wiki/Progress)
   - Success
   - Error
 
