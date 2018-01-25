@@ -13,6 +13,10 @@ For the sake of providing a single installer experience, every install is treate
 
 The installer may also be used as a recovery medium, whether used from an external drive or from a special partition on the device. If booting to the recovery partition, we may want to slightly tailor the experience and copy.
 
+## Downstream Customization
+
+One goal of the installer is to be customizable by downstream projects wishing to ship it. We should include style classes in each view to facilitate custom CSS, and always use the system-wide OS name rather than hardcoding any specific OS.
+
 ## Flow
 
 The flow of the installer is relatively linear with a few areas that branch off.
