@@ -42,4 +42,4 @@ The flow of the installer is relatively linear with a few areas that branch off.
   - Success
   - Error
 
-![Flow chart](https://raw.githubusercontent.com/elementary/installer/master/flow.png)
+![Flow chart](https://i.imgur.com/TrHYAZn.png)
