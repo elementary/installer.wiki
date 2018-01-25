@@ -8,3 +8,38 @@ The installation experience should be attractive and effortless to reassure new 
 For the sake of providing a single installer experience, every install is treated as an OEM install; the primary purpose of the installer is to get the bootable OS onto a device. Additional setup (like creating users) will happen after the first boot into the clean system and **not** in the installer.
 
 The installer may also be used as a recovery medium, whether used from an external drive or from a special partition on the device. If booting to the recovery partition, we may want to slightly tailor the experience and copy.
+
+# Flow
+
+The flow of the installer is relatively linear with a few areas that branch off.
+
+- Language
+- Keyboard Layout
+- Demo Mode or Install?
+- Issue Detection
+- Encryption
+  - Encryption Password
+- Installation Type (depends on your hardware and any existing installations)
+  - Clean Drive
+    - Choose Disk (Clean Install)
+    - Set Partitions (Custom Install)
+  - Our OS (current release)
+    - Choose Disk (Clean Install)
+    - Set Partitions (Custom Install)
+  - Our OS (previous release)
+    - Choose Disk (Clean Install)
+    - Set Partitions (Custom Install)
+  - Other OS
+    - Choose Disk (Clean Install)
+    - Set Partitions (Custom Install)
+    - Dual Boot
+  - Multiple OSes
+    - Choose Disk (Clean Install)
+    - Set Partitions (Custom Install)
+    - Choose Partition (if replace/upgrade/refresh existing OS)
+    - Install (if only one disk)
+- Install
+  - Success
+  - Error
+
+![Flow chart](https://raw.githubusercontent.com/elementary/installer/master/flow.png)
