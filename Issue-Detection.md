@@ -11,7 +11,7 @@ Here are the checks in order:
 # Fatal Checks
 
 ### Not Enough Space
-There is not enough room on your device to install elementary. We recommend a minimum of 5GB of storage
+There is not enough room on your device to install elementary. We recommend a minimum of 5 GB of storage. This should detect that _at least one disk_ has enough space to install.
 
 # Non-Fatal Checks
 
