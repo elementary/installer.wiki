@@ -1,4 +1,6 @@
-Before installation, we check to see if installation is possible and all the correct conditions are met
+![Issue Detection: Power screenshot](https://i.imgur.com/Etwqh48.png)
+
+Before installation, we check to see if installation is possible and all the correct conditions are met.
 
 - These checks should be presented in order of severity. In other words, who cares about plugging your laptop in if there's not enough space on your VM.
 
@@ -11,7 +13,7 @@ Here are the checks in order:
 # Fatal Checks
 
 ### Not Enough Space
-There is not enough room on your device to install elementary. We recommend a minimum of 5 GB of storage. This should detect that _at least one disk_ has enough space to install.
+There is not enough room on your device to install elementary. We recommend a minimum of 5 GB of storage. This should detect that _at least one disk_ has enough total space to install. This is **not** a check of free space, as an option is to do a clean installation; we're just checking the actual size of each disk.
 
 # Non-Fatal Checks
 
