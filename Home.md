@@ -42,4 +42,6 @@ The flow of the installer is relatively linear with a few areas that branch off.
   - Success
   - Error
 
+## Scary (but hopefully accurate) chart
+
 ![Flow chart](https://i.imgur.com/TrHYAZn.png)
