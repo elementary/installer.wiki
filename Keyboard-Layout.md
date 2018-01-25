@@ -5,3 +5,7 @@ Currently, Ubiquity shows two columns, the top-level and the specific layout. It
 At the very least, we need a method to choose a top-level and specific layout. We should choose the pre-selected layout based on the selected language.
 
 ![Keyboard Layout Screenshot](https://i.imgur.com/fuy5fJi.png)
+
+If there are multiple valid sub-layouts, we use a stack switcher to show them, along with a back button to go back and choose a different top-level layout. If there is only one valid layout, we just select it without using the stack switcher.
+
+Below the layouts, we provide an entry to test the currently-selected layout, along with a button to preview the layout visually.
