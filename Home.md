@@ -15,7 +15,7 @@ The flow of the installer is relatively linear with a few areas that branch off.
 
 - [Language](https://github.com/elementary/installer/wiki/Language)
 - [Keyboard Layout](https://github.com/elementary/installer/wiki/Keyboard-Layout)
-- Demo Mode or Install?
+- [Try or Install](https://github.com/elementary/installer/wiki/Try-or-Install)
 - [Issue Detection](https://github.com/elementary/installer/wiki/Issue-Detection)
 - [Encryption](https://github.com/elementary/installer/wiki/Encryption)
   - Encryption Password
