@@ -1,1 +1,1 @@
-Welcome to the pantheon-installer wiki!
+Welcome to the elementary Installer wiki!
