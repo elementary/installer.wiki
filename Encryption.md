@@ -9,7 +9,7 @@ To accomplish these, we split encryption into two views:
 
 ![Disk Encryption screenshot](https://i.imgur.com/pFyugH8.png)
 
-Since this is non-destructive at this point (users can go back until they choose their disk and start the installation), we don't need to totally protect them from clicking through to the next screen.
+Since this is non-destructive at this point (users can go back until they choose their disk and start the installation), we don't need to totally protect them from clicking through to the next screen. We also carefully considered the ordering of the information 
 
 ![Encryption Password screenshot](https://i.imgur.com/ge9VaPn.png)
 
