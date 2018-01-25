@@ -16,10 +16,10 @@ The flow of the installer is relatively linear with a few areas that branch off.
 - [Language](https://github.com/elementary/installer/wiki/Language)
 - [Keyboard Layout](https://github.com/elementary/installer/wiki/Keyboard-Layout)
 - Demo Mode or Install?
-- Issue Detection
+- [Issue Detection](https://github.com/elementary/installer/wiki/Issue-Detection)
 - Encryption
   - Encryption Password
-- Installation Type (depends on your hardware and any existing installations)
+- [Installation Type](https://github.com/elementary/installer/wiki/Installation-Type) (depends on your hardware and any existing installations)
   - Clean Drive
     - Choose Disk (Clean Install)
     - Set Partitions (Custom Install)
@@ -38,7 +38,7 @@ The flow of the installer is relatively linear with a few areas that branch off.
     - Set Partitions (Custom Install)
     - Choose Partition (if replace/upgrade/refresh existing OS)
     - Install (if only one disk)
-- Install
+- Installation Progress
   - Success
   - Error
 
