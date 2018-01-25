@@ -13,8 +13,8 @@ The installer may also be used as a recovery medium, whether used from an extern
 
 The flow of the installer is relatively linear with a few areas that branch off.
 
-- [Language](../Language)
-- [Keyboard Layout](../Keyboard-Layout)
+- [Language](https://github.com/elementary/installer/wiki/Language)
+- [Keyboard Layout](https://github.com/elementary/installer/wiki/Keyboard-Layout)
 - Demo Mode or Install?
 - Issue Detection
 - Encryption
