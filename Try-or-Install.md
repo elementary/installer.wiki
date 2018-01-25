@@ -1,0 +1,9 @@
+Before we proceed, we should give the user the opportunity to try the OS without affecting their hardware, e.g. as a demo or for recovery purposes.
+
+![Try or Install screenshot](https://i.imgur.com/YDLfX1W.png)
+
+This screen should explain that the user can either install the OS or use Demo Mode, and that:
+1. Data from your previous operating system is unchanged in Demo Mode.
+2. Any changes made in Demo Mode will not be saved.
+3. You can always return to the installer from Demo Mode by selecting the Install icon.
+4. Performance and features in Demo Mode may not reflect the installed experience.
