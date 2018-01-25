@@ -39,7 +39,7 @@ The flow of the installer is relatively linear with a few areas that branch off.
     - Choose Partition (if replace/upgrade/refresh existing OS)
     - Installation Progress (if only one disk)
 - [Installation Progress](https://github.com/elementary/installer/wiki/Progress)
-  - Success
+  - [Success](https://github.com/elementary/installer/wiki/Success)
   - Error
 
 ## Scary (but hopefully accurate) chart
