@@ -9,7 +9,13 @@ To accomplish these, we split encryption into two views:
 
 ![Disk Encryption screenshot](https://i.imgur.com/pFyugH8.png)
 
-Since this is non-destructive at this point (users can go back until they choose their disk and start the installation), we don't need to totally protect them from clicking through to the next screen. We also carefully considered the ordering of the information; we start with the most important and positive aspect, inform them about the potential performance impact, then detail when a password will be required. The last point leads nicely into the next screen if they choose to encrypt:
+Since this is non-destructive at this point (users can go back until they choose their disk and start the installation), we don't need to totally protect them from clicking through to the next screen. We tell the user:
+
+- Encrypting this disk protects data from being read by others with physical access to this device.
+- Disk encryption may minimally impact read and write speed when performing intense tasks.
+- The encryption password will be required each time you turn on this device or restart.
+
+We carefully considered this ordering; we start with the most important and positive aspect, inform them about the potential performance impact, then detail when a password will be required. The last point leads nicely into the next screen if they choose to encrypt:
 
 ![Encryption Password screenshot](https://i.imgur.com/ge9VaPn.png)
 
