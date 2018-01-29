@@ -5,7 +5,7 @@ We have a number of goals with the encryption views:
 3. Allow users to opt out of encryption if they have a good reason.
 4. Encourage the user to provide a strong password while understanding when and how they will need to use it.
 
-To accomplish these, we split encryption into two views:
+To accomplish these, we split encryption into two steps:
 
 ![Disk Encryption screenshot](https://i.imgur.com/pFyugH8.png)
 
@@ -19,4 +19,4 @@ We carefully considered this ordering; we start with the most important and posi
 
 ![Encryption Password screenshot](https://i.imgur.com/ge9VaPn.png)
 
-The password screen acts as a sort of roadblock requiring user interaction, since they need to understand the implications of this password. They can still go back and opt out of encryption.
+Choosing a password acts as a sort of roadblock requiring user interaction, since they need to understand the implications of this password. They can still go back and opt out of encryption.
