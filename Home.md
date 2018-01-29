@@ -48,7 +48,7 @@ The flow of the installer is relatively linear with a few areas that branch off.
     - Installation Progress (if only one disk)
 - [Installation Progress](https://github.com/elementary/installer/wiki/Progress)
   - [Success](https://github.com/elementary/installer/wiki/Success)
-  - Error
+  - [Error](https://github.com/elementary/installer/wiki/Error)
 
 ### Scary (but hopefully accurate) chart
 
