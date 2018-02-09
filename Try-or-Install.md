@@ -8,6 +8,6 @@ This screen should explain that the user can either install the OS or use Demo M
 3. You can always return to the installer from Demo Mode by selecting the Install icon.
 4. Performance and features in Demo Mode may not reflect the installed experience.
 
-This screen is also intended to be displayed if the user has logged out of Demo Mode.
+This screen is also intended to be displayed if the user has logged out of Demo Mode (since we can reuse the previously-selected language and keyboard layout).
 
 We give the user the opportunity to shut down here in case Demo Mode or installing is not actually what they want to to right now.
