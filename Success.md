@@ -1,6 +1,6 @@
 The installation has successfully finished, and we're ready for a user to set up their data. If there is no user action for 30 seconds, we automatically restart the device into the installed OS.
 
-![Success screenshot](https://i.imgur.com/WbTScWh.png)
+![Success screenshot](https://user-images.githubusercontent.com/611168/36557745-5d7801e8-17c6-11e8-9c03-232c7b28e1d1.png)
 
 There are two possibilities from this screen, and we treat them slightly differently:
 
