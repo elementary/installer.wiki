@@ -3,7 +3,7 @@
 - [Try or Install](https://github.com/elementary/installer/wiki/Try-or-Install)
 - [Issue Detection](https://github.com/elementary/installer/wiki/Issue-Detection)
 - [Encryption](https://github.com/elementary/installer/wiki/Encryption)
-- [Installation Type](https://github.com/elementary/installer/wiki/Installation-Type)
+- Drive Selection
 - [Installation Progress](https://github.com/elementary/installer/wiki/Progress)
   - [Success](https://github.com/elementary/installer/wiki/Success)
   - [Error](https://github.com/elementary/installer/wiki/Error)
