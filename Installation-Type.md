@@ -1,4 +1,4 @@
-We have multiple screens here that show based on the user's hardware and any existing installations.
+Eventually, we plan to have multiple screens here that intelligently show based on the user's hardware and any existing installations.
 
 ## Clean Drives
 
