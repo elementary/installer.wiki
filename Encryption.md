@@ -7,7 +7,7 @@ We have a number of goals with the encryption views:
 
 To accomplish these, we split encryption into two steps:
 
-![Disk Encryption screenshot](https://i.imgur.com/pFyugH8.png)
+![Disk Encryption screenshot](https://i.imgur.com/t9oGQoY.png)
 
 Since this is non-destructive at this point (users can go back until they choose their disk and start the installation), we don't need to totally protect them from clicking through to the next screen. We tell the user:
 
@@ -15,8 +15,10 @@ Since this is non-destructive at this point (users can go back until they choose
 - Disk encryption may minimally impact read and write speed when performing intense tasks.
 - The encryption password will be required each time you turn on this device or restart.
 
-We carefully considered this ordering; we start with the most important and positive aspect, inform them about the potential performance impact, then detail when a password will be required. The last point leads nicely into the next screen if they choose to encrypt:
+We carefully considered this ordering; we start with the most important and positive aspect, inform them about the potential performance impact, then detail when a password will be required. 
 
-![Encryption Password screenshot](https://i.imgur.com/ge9VaPn.png)
+The last point leads nicely into the next step if they choose to encrypt. The right half of the view switches to expose password instructions and entries:
 
-Choosing a password acts as a sort of roadblock requiring user interaction, since they need to understand the implications of this password. They can still go back and opt out of encryption.
+![Encryption Password screenshot](https://i.imgur.com/qs2K5ZO.png)
+
+Choosing a password acts as a sort of roadblock requiring user interaction, since they need to understand the implications of this password. They can still go back and opt out of encryption. We also present tips from libpwquality, to encourage a strong password, but don't prevent the user from using what appears to be a weak password because we don't know the full context of their choice.
