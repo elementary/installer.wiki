@@ -27,7 +27,7 @@ The flow of the installer is relatively linear with a few areas that branch off.
 - [Issue Detection](https://github.com/elementary/installer/wiki/Issue-Detection)
 - [Encryption](https://github.com/elementary/installer/wiki/Encryption)
   - Encryption Password
-- Drive Selection
+- [Drive Selection](https://github.com/elementary/installer/wiki/Drive-Selection)
 - [Installation Progress](https://github.com/elementary/installer/wiki/Progress)
   - [Success](https://github.com/elementary/installer/wiki/Success)
   - [Error](https://github.com/elementary/installer/wiki/Error)
