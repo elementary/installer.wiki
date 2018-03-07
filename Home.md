@@ -34,4 +34,6 @@ The flow of the installer is relatively linear with a few areas that branch off.
 
 ### Scary (but hopefully accurate) chart
 
+This represents the eventual goal of the installer. A minimum viable implementation might not cover every screen below; see the list above and in the sidebar for the current implementation plans.
+
 ![Flow chart](https://i.imgur.com/TrHYAZn.png)
