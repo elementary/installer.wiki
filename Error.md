@@ -1,3 +1,5 @@
+![screenshot](https://user-images.githubusercontent.com/611168/36561337-b34fa814-17d0-11e8-897b-794a042be6a4.png)
+
 In the case of a failure, the results are potentially catastrophic. This likely points to hardware failure, and their install is in an unknown state. The best we can do is tell the user something bad happened and let them:
 
 1. Try the installation again,
