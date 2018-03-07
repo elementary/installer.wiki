@@ -1,4 +1,4 @@
-![Issue Detection: Power screenshot](https://i.imgur.com/Etwqh48.png)
+![Issue Detection: Power screenshot](https://i.imgur.com/XNSwVlK.png)
 
 Before installation, we check to see if installation is possible and all the correct conditions are met.
 
