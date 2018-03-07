@@ -1,6 +1,6 @@
 Before we proceed, we should give the user the opportunity to try the OS without affecting their hardware, e.g. as a demo or for recovery purposes.
 
-![Try or Install screenshot](https://i.imgur.com/YDLfX1W.png)
+![Try or Install screenshot](https://user-images.githubusercontent.com/611168/36611201-f44471a0-188f-11e8-9dc1-5d78e2254961.png)
 
 This screen should explain that the user can either install the OS or use Demo Mode, and that:
 1. Data from your previous operating system is unchanged in Demo Mode.
