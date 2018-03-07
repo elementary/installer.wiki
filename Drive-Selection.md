@@ -1,3 +1,5 @@
+We need to know where the install is going.
+
 ![screenshot](https://cdn-images-1.medium.com/1*t9Wk2yXQpkOTon2T-qBLPA.png)
 
 For an mvp, we'll present a list of detected drives for the user to perform a clean install. This will initially only support erasing all data from a single drive, and will not support dual booting, custom partitioning, etc.
