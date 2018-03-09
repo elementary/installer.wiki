@@ -11,3 +11,16 @@ Invalid drives—i.e., [the boot drive](https://github.com/elementary/installer/
 # Custom
 
 After the initial Drive Selection view is implemented, a "Custom" option could be added that displays a partition selection view with all detected disks and partitions, and a combobox for `/`, `/home`, EFI, etc. Partitioning itself is **not** planned to be designed or implemented within the Installer UI, but could be achieved with an external tool launched by the installer from the Custom view.
+
+# Order Reasoning
+
+We spent a lot of time playing with different orders for the Encryption and Drive Selection views. We present Drive Selection very last because it gives us a at least two things:
+
+1. Clear association between the non-reversible destructive action and the drive being "destroyed,"
+2. Consistent placement of the non-reversible destructive action, whether or not the user is encrypting.
+
+1 is important because we don't want the user to feel like they have to go backwards to recall which drive or data is going to be erased, but we also didn't want to add yet another view in the mix (i.e. a summary) since the whole process is relatively fast and configuration-free.
+
+2 is necessary because it simplifies the primary and secondary actions available when choosing encryption. If encryption were to be the last screen before starting the actual install, we'd have to communicate a combination of a suggested and a destructive action in one place. Since these two types of actions are styled differently, we'd have to choose between potentially making encryption itself look dangerous, or not communicating the non-reversible nature of starting the install.
+
+Instead, putting Drive Selection last lets us encourage encryption with a suggested action and properly communicate the non-reversible nature of starting the install in two different steps. Further, it associates the non-reversible destructive action of starting the install with the drive that is being erased.
