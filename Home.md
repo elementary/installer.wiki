@@ -25,9 +25,9 @@ The flow of the installer is relatively linear with a few areas that branch off.
 - [Keyboard Layout](https://github.com/elementary/installer/wiki/Keyboard-Layout)
 - [Try or Install](https://github.com/elementary/installer/wiki/Try-or-Install)
 - [Issue Detection](https://github.com/elementary/installer/wiki/Issue-Detection)
-- [Encryption](https://github.com/elementary/installer/wiki/Encryption)
-  - Encryption Password
 - [Drive Selection](https://github.com/elementary/installer/wiki/Drive-Selection)
+  - [Custom Partitioning](https://github.com/elementary/installer/wiki/Custom-Partitioning)
+- [Encryption](https://github.com/elementary/installer/wiki/Encryption)
 - [Installation Progress](https://github.com/elementary/installer/wiki/Progress)
   - [Success](https://github.com/elementary/installer/wiki/Success)
   - [Error](https://github.com/elementary/installer/wiki/Error)
