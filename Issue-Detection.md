@@ -20,5 +20,8 @@ There is not enough room on your device to install elementary. We recommend a mi
 ### Your Device May Be Too Slow
 Your device doesn't meet the recommended hardware requirements. This may cause it to run slowly or freeze.
 
+### Virtual Machine
+You appear to be installing in a virtual machine. Some parts of elementary OS may run slowly, freeze, or not function properly in a virtual machine. It's recommended to install on real hardware.
+
 ### Connect to a Power Source
 Your device is running on battery power. It's recommended to be plugged in while installing elementary OS.
