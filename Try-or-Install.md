@@ -13,10 +13,10 @@ We give the user the opportunity to shut down here in case Demo Mode or installi
 
 # Install Type
 
-Rather than create yet another screen, we can also use this view to pick an installation type. We always offer:
+Rather than create yet another screen, we can also use this view to pick an installation type. In addition to "Demo Mode," we always offer:
 
-1. Clean install (erase everything and install the OS fresh, using sane defaults)
-2. Custom (manually pick partitions and filesystems)
+1. "Clean Install" (erase everything and install the OS fresh, using sane defaults)
+2. "Custom" (manually pick partitions and filesystems)
 
 ## Our OS
 
