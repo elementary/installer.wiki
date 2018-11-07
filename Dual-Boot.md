@@ -1,0 +1,3 @@
+If the device has **one** copy of a _different_ OS—i.e. anything but elementary OS in our case—and they choose to dual boot, we must let them choose the amount of storage to give the new OS. In this early mockup, Ubuntu is the "other" OS when installing elementary OS:
+
+![Mockup](https://lh5.googleusercontent.com/I2EJjOBOVhX0DhIm6BSfTdk5jYGy3Y36iTiecxt-QTxz11iB-jYMNqqWVTuKgDNl4RgeklwvSEaXBoc4uqMjAFPMPkj6ye609gL6-vicgXNmTJujAFZewkyNnbJQeorXkizYGgo)
