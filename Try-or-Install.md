@@ -36,6 +36,8 @@ If the device has one copy of a different OS (Linux-based or otherwise), we shou
 
 If the device has only one OS but not enough empty space for dual boot, we should mark the option as insensitive and add a tooltip with "Not Enough Space".
 
+[Dual Boot](https://github.com/elementary/installer/wiki/Dual-Boot)
+
 ## Multiple OSes
 
 If the device has multiple OSes detected, we have the most complex situation. In order to simplify it for ourselves to start, we could just offer the same options as a clean drive ("Clean Install" and "Custom"). Eventually we could attempt to detect previous and current versions of our OS and offer the Upgrade and Refresh options as appropriate.
