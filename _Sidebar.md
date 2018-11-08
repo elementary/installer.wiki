@@ -1,7 +1,7 @@
 - [Language](https://github.com/elementary/installer/wiki/Language)
 - [Keyboard Layout](https://github.com/elementary/installer/wiki/Keyboard-Layout)
 - [Try or Install](https://github.com/elementary/installer/wiki/Try-or-Install)
-  - [Dual Boot](https://github.com/elementary/installer/wiki/Try-or-Install)
+  - [Dual Boot](https://github.com/elementary/installer/wiki/Dual-Boot)
   - [Drive Selection](https://github.com/elementary/installer/wiki/Drive-Selection)
   - [Custom Partitioning](https://github.com/elementary/installer/wiki/Custom-Partitioning)
 - [Issue Detection](https://github.com/elementary/installer/wiki/Issue-Detection)
