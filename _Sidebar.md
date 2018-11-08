@@ -3,7 +3,7 @@
 - [Try or Install](https://github.com/elementary/installer/wiki/Try-or-Install)
   - [Dual Boot](https://github.com/elementary/installer/wiki/Try-or-Install)
   - [Drive Selection](https://github.com/elementary/installer/wiki/Drive-Selection)
-    - [Custom Partitioning](https://github.com/elementary/installer/wiki/Custom-Partitioning)
+  - [Custom Partitioning](https://github.com/elementary/installer/wiki/Custom-Partitioning)
 - [Issue Detection](https://github.com/elementary/installer/wiki/Issue-Detection)
 - [Encryption](https://github.com/elementary/installer/wiki/Encryption)
 - [Installation Progress](https://github.com/elementary/installer/wiki/Progress)
