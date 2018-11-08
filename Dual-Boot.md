@@ -1,3 +1,3 @@
 If the device has **one** copy of a _different_ OS—i.e. anything but elementary OS in our case—and they choose to dual boot, we must let them choose the amount of storage to give the new OS.
 
-![mockup](https://user-images.githubusercontent.com/611168/48170725-ebedfa80-e2b5-11e8-82fb-ba04c14f8e3c.png)
+![mockup](https://user-images.githubusercontent.com/611168/48171943-33c35080-e2bb-11e8-8bf7-a178654e0587.png)
