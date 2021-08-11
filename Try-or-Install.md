@@ -1,6 +1,6 @@
 Before we proceed, we should give the user the opportunity to try the OS without affecting their hardware, e.g. as a demo or for recovery purposes.
 
-![Try or Install screenshot](https://user-images.githubusercontent.com/611168/40029467-0c5b0618-57a2-11e8-99e9-7a7598d8c944.png)
+![Try or Install screenshot](https://blog.elementary.io/images/elementary-os-6-odin-released/installer-try-install.png)
 
 This screen should explain that the user can either install the OS or use Demo Mode, and that:
 1. Data from your previous operating system is unchanged in Demo Mode.
