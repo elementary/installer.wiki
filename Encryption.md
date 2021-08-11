@@ -1,13 +1,23 @@
-We have a number of goals with the encryption views:
+Originally, we had a number of goals with the encryption views:
 
 1. Strongly push encryption by default. Better securing user data is worth it.
-2. Clearly and honestly explain the implications, whether or not the user might fully understand disk encryption.
-3. Allow users to opt out of encryption if they have a good reason.
+2. Allow users to opt out of encryption if they have a good reason.
+3. Clearly and honestly explain the implications, whether or not the user might fully understand disk encryption.
 4. Encourage the user to provide a strong password while understanding when and how they will need to use it.
 
-To accomplish these, we split encryption into two steps:
+However, users keep hitting negative experiences with encryption:
 
-![Disk Encryption screenshot](https://i.imgur.com/t9oGQoY.png)
+1. No localization
+2. No support for Bluetooth keyboards
+3. No support for touch input
+4. No synchronization with the user password
+5. Grub shows on every boot
+
+These were pervasive enough that we've decided to make it **opt-in** rather than the default. This is in line with what other major desktop OSes do, while still being a better experience to enable it.
+
+To enable encryption while still explaining the implications and providing guidance for passwords, we split encryption into two steps:
+
+![Disk Encryption screenshot](https://blog.elementary.io/images/elementary-os-6-odin-released/installer-encrypt.png)
 
 Since this is non-destructive at this point (users can go back until they choose their disk and start the installation), we don't need to totally protect them from clicking through to the next screen. We tell the user:
 
