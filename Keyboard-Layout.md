@@ -4,7 +4,7 @@ You need to be able to set your keyboard layout early on, before being able to â
 
 At the very least, we need a method to choose a top-level and specific layout. We should choose the pre-selected layout based on the selected language.
 
-![Top-level screenshot](https://imgur.com/5SpzLuc.png)
+![Top-level screenshot](https://blog.elementary.io/images/elementary-os-6-odin-released/initial-setup-keyboard.png)
 
 If there are multiple valid sub-layouts, we append an ellipsis (â€¦) to the row and use a stack switcher to show them, along with a back button to go back and choose a different top-level layout. If there is only one valid layout, we just select it without using the stack switcher.
 
